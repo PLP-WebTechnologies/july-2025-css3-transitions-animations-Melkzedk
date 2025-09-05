@@ -21,3 +21,6 @@ function changeBoxColor(color) {
   const box = document.querySelector(".box");
   box.style.backgroundColor = color;
 }
+
+
+11// Event listeners for buttons
